@@ -16,6 +16,24 @@
       "revId": "6d5467dc95f3e970eb81d6a7ea5b3bcc3b015078",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c4b2ae5b_f7f118a7",
+        "filename": "msm8960/libgenlock/genlock.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-12-12T22:00:43Z",
+      "side": 1,
+      "message": "I just refactored. Old-style, the code inside the functions in the anonymous namespace was \"commented out.\" Problem is that if USE_GENLOCK isn\u0027t defined, the functions are not used, either (the use is inside another #ifdef USE_GENLOCK).\n\nSo the change here makes all those functions only declared when USE_GENLOCK. It doesn\u0027t change the semantics...",
+      "parentUuid": "84bc3633_72825692",
+      "revId": "6d5467dc95f3e970eb81d6a7ea5b3bcc3b015078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
