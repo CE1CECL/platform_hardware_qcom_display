@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "84bc3633_72825692",
+        "filename": "msm8960/libgenlock/genlock.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1020680
+      },
+      "writtenOn": "2014-12-12T21:55:08Z",
+      "side": 1,
+      "message": "Are you sure you want to remove these ifdef. I am not sure which device is genlock or not.",
+      "revId": "6d5467dc95f3e970eb81d6a7ea5b3bcc3b015078",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
