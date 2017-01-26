@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b36f75b6_ed9b48c2",
+        "filename": "msm8994/libcopybit/Android.mk",
+        "patchSetId": 4
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2017-01-26T18:40:18Z",
+      "side": 1,
+      "message": "Ok, here is where copybit.XXXX was defined ...",
+      "range": {
+        "startLine": 22,
+        "startChar": 33,
+        "endLine": 22,
+        "endChar": 65
+      },
+      "revId": "4795a80c3a35a2bb01659c644a1577a5fdad92d6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
