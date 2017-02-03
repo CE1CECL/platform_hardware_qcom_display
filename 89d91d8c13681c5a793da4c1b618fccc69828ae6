@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cfebb5c0_abdb92d0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-02-03T20:43:30Z",
+      "side": 1,
+      "message": "For future reference, in order for Gerrit to see the Change-Id (and thus to upload a new patch revision), it needs to be in the last paragraph. So no newlines in between the end of the commit message and the Change-Id line.",
+      "revId": "89d91d8c13681c5a793da4c1b618fccc69828ae6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
