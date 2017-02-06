@@ -1,0 +1,9 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Martijn Coenen <maco@google.com>
+Code-Review+2: Martijn Coenen <maco@google.com>
+Autosubmit+1: Martijn Coenen <maco@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Mon, 06 Feb 2017 14:46:44 +0000
+Reviewed-on: https://android-review.googlesource.com/333683
+Project: platform/hardware/qcom/display
+Branch: refs/heads/master
