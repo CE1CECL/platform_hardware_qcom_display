@@ -1,0 +1,9 @@
+Code-Review+2: Ryan Campbell <ryanjcampbell@google.com>
+Code-Review+1: Naseer Ahmed <naseer@quicinc.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Chia-I Wu <olv@google.com>
+Submitted-by: Chia-I Wu <olv@google.com>
+Submitted-at: Wed, 22 Feb 2017 21:14:24 +0000
+Reviewed-on: https://android-review.googlesource.com/342616
+Project: platform/hardware/qcom/display
+Branch: refs/heads/master
