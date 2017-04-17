@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0654a328_9719944b",
+        "filename": "msm8998/libcopybit/copybit.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2017-04-17T22:55:39Z",
+      "side": 0,
+      "message": "keep this blank line",
+      "range": {
+        "startLine": 36,
+        "startChar": 20,
+        "endLine": 36,
+        "endChar": 20
+      },
+      "revId": "f7f41ff01430662e40a87f6c5582ce8a68c68d1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "5ba05b10_7a5c9aa2",
+        "filename": "msm8998/libqdutils/qdMetaData.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2017-04-17T22:55:39Z",
+      "side": 0,
+      "message": "conflicts with upstream",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 36,
+        "endChar": 23
+      },
+      "revId": "f7f41ff01430662e40a87f6c5582ce8a68c68d1e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
