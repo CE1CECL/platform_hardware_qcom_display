@@ -28,11 +28,14 @@
  */
 
 #include <errno.h>
+#include <inttypes.h>
+#include <stdint.h>
 #include <string.h>
 #include <sys/mman.h>
-#include <cutils/log.h>
+
+#include <log/log.h>
+
 #include <gralloc_priv.h>
-#include <inttypes.h>
 #include "qdMetaData.h"
 
 int setMetaData(private_handle_t *handle, DispParamType paramType,

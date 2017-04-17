@@ -15,21 +15,19 @@
  * limitations under the License.
  */
 
-
 // #define LOG_NDEBUG 0
 
-#include <cutils/log.h>
-
-#include <stdint.h>
-#include <stdlib.h>
-#include <string.h>
-#include <unistd.h>
 #include <errno.h>
 #include <fcntl.h>
 #include <pthread.h>
-
+#include <stdint.h>
+#include <stdlib.h>
+#include <string.h>
 #include <sys/ioctl.h>
 #include <sys/types.h>
+#include <unistd.h>
+
+#include <log/log.h>
 
 #include <hardware/lights.h>
 

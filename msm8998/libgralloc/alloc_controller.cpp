@@ -27,9 +27,15 @@
  * IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
-#include <cutils/log.h>
-#include <fcntl.h>
 #include <dlfcn.h>
+#include <fcntl.h>
+
+#include <algorithm>
+
+#include <log/log.h>
+#include <utils/Mutex.h>
+#include <utils/Singleton.h>
+
 #include "gralloc_priv.h"
 #include "alloc_controller.h"
 #include "memalloc.h"
@@ -37,9 +43,6 @@
 #include "gr.h"
 #include "qd_utils.h"
 #include <qdMetaData.h>
-#include <utils/Singleton.h>
-#include <utils/Mutex.h>
-#include <algorithm>
 
 #ifdef VENUS_COLOR_FORMAT
 #include <media/msm_media_info.h>
