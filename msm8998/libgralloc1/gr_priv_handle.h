@@ -20,7 +20,10 @@
 #ifndef __GR_PRIV_HANDLE_H__
 #define __GR_PRIV_HANDLE_H__
 
-#include <cutils/log.h>
+#include <stdint.h>
+
+#include <log/log.h>
+
 #include <hardware/gralloc1.h>
 
 #define GRALLOC1_FUNCTION_PERFORM 0x00001000
