@@ -27,7 +27,10 @@
  * IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
-#include <cutils/log.h>
+#include <string.h>
+
+#include <log/log.h>
+
 #include <sync/sync.h>
 
 #include "gr_device_impl.h"
