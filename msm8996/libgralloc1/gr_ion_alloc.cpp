@@ -183,14 +183,14 @@ int IonAlloc::CleanBuffer(void *base, unsigned int size, unsigned int offset, in
   struct ion_custom_data d;
   switch (op) {
     case CACHE_CLEAN:
-      d.cmd = ION_IOC_CLEAN_CACHES;
+      d.cmd = UINT(ION_IOC_CLEAN_CACHES);
       break;
     case CACHE_INVALIDATE:
-      d.cmd = ION_IOC_INV_CACHES;
+      d.cmd = UINT(ION_IOC_INV_CACHES);
       break;
     case CACHE_CLEAN_AND_INVALIDATE:
     default:
-      d.cmd = ION_IOC_CLEAN_INV_CACHES;
+      d.cmd = UINT(ION_IOC_CLEAN_INV_CACHES);
   }
 
   d.arg = (unsigned long)(&flush_data);  // NOLINT
