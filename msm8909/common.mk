@@ -65,5 +65,3 @@ ifeq ($(call is-vendor-board-platform,QCOM),true)
     common_deps += $(BOARD_KERNEL_HEADER_DEPENDENCIES)
     kernel_includes += $(BOARD_KERNEL_HEADER_DIR)
 endif
-
-common_clang_flags := true
