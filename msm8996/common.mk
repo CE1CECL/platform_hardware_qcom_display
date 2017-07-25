@@ -21,8 +21,6 @@ common_flags := -DDEBUG_CALC_FPS -Wno-missing-field-initializers
 common_flags += -Wconversion -Wall -Werror
 ifeq ($(TARGET_IS_HEADLESS), true)
     LOCAL_CLANG := false
-else
-    LOCAL_CLANG := true
 endif
 
 ifneq ($(TARGET_USES_GRALLOC1), true)

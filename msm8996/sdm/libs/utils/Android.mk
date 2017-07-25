@@ -9,7 +9,6 @@ LOCAL_C_INCLUDES              := $(common_includes)
 LOCAL_CFLAGS                  := -Wno-missing-field-initializers \
                                  -std=c++11 -fcolor-diagnostics\
                                  -DLOG_TAG=\"SDM\" $(common_flags)
-LOCAL_CLANG                   := true
 LOCAL_SRC_FILES               := debug.cpp \
                                  rect.cpp \
                                  sys.cpp \
