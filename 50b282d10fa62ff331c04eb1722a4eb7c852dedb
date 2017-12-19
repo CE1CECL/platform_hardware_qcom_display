@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cbdf2839_12a1ca66",
+        "filename": "msm8998/libgralloc1/gr_ion_alloc.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2017-12-19T18:00:50Z",
+      "side": 1,
+      "message": "nit: should move to above android headers, and below system headers group",
+      "range": {
+        "startLine": 44,
+        "startChar": 0,
+        "endLine": 45,
+        "endChar": 0
+      },
+      "revId": "50b282d10fa62ff331c04eb1722a4eb7c852dedb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
