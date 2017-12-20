@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "51a0cc21_dfcbdf5d",
+        "filename": "msm8998/sdm/libs/hwc2/hwc_display.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 840,
+      "author": {
+        "id": 1016219
+      },
+      "writtenOn": "2017-12-20T16:53:23Z",
+      "side": 1,
+      "message": "I am not sure about this.\nSeems that it is doing the same thing.",
+      "revId": "724c42e0907ad2a55981ffc0518c1328679aa226",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
