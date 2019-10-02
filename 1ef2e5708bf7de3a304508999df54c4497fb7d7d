@@ -1,0 +1,7 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Code-Review+2: Will Mcvicker <willmcvicker@google.com>
+Submitted-by: Steven Moreland <smoreland@google.com>
+Submitted-at: Wed, 02 Oct 2019 17:15:22 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/hardware/qcom/display/+/1130344
+Project: platform/hardware/qcom/display
+Branch: refs/heads/master
