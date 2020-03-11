@@ -314,37 +314,38 @@ int engine_blit(int srcFenceFd)
 void checkGlError(const char *file, int line)
 //-----------------------------------------------------------------------------
 {
-  for (GLint error = glGetError(); error; error = glGetError()) {
-    char *pError;
-    switch (error) {
-      case GL_NO_ERROR:
-        pError = (char *)"GL_NO_ERROR";
-        break;
-      case GL_INVALID_ENUM:
-        pError = (char *)"GL_INVALID_ENUM";
-        break;
-      case GL_INVALID_VALUE:
-        pError = (char *)"GL_INVALID_VALUE";
-        break;
-      case GL_INVALID_OPERATION:
-        pError = (char *)"GL_INVALID_OPERATION";
-        break;
-      case GL_OUT_OF_MEMORY:
-        pError = (char *)"GL_OUT_OF_MEMORY";
-        break;
-      case GL_INVALID_FRAMEBUFFER_OPERATION:
-        pError = (char *)"GL_INVALID_FRAMEBUFFER_OPERATION";
-        break;
-
-      default:
-        ALOGE("glError (0x%x) %s:%d\n", error, file, line);
-        return;
-    }
-
-    ALOGE("glError (%s) %s:%d\n", pError, file, line);
+  GLint error = glGetError();
+  if (!error) {
     return;
   }
-  return;
+
+  char *pError;
+  switch (error) {
+    case GL_NO_ERROR:
+      pError = (char *)"GL_NO_ERROR";
+      break;
+    case GL_INVALID_ENUM:
+      pError = (char *)"GL_INVALID_ENUM";
+      break;
+    case GL_INVALID_VALUE:
+      pError = (char *)"GL_INVALID_VALUE";
+      break;
+    case GL_INVALID_OPERATION:
+      pError = (char *)"GL_INVALID_OPERATION";
+      break;
+    case GL_OUT_OF_MEMORY:
+      pError = (char *)"GL_OUT_OF_MEMORY";
+      break;
+    case GL_INVALID_FRAMEBUFFER_OPERATION:
+      pError = (char *)"GL_INVALID_FRAMEBUFFER_OPERATION";
+      break;
+
+    default:
+      ALOGE("glError (0x%x) %s:%d\n", error, file, line);
+      return;
+  }
+
+  ALOGE("glError (%s) %s:%d\n", pError, file, line);
 }
 
 //-----------------------------------------------------------------------------
