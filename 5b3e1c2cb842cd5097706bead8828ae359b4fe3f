@@ -22,6 +22,47 @@
       "revId": "5b3e1c2cb842cd5097706bead8828ae359b4fe3f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "44448285_ec92e474",
+        "filename": "msm8909/gpu_tonemapper/glengine.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2020-03-17T16:52:16Z",
+      "side": 0,
+      "message": "OK, so if `glGetError()` has to be called repeatedly, would you like for me to remove the `return;` at the end of this loop instead?\n\nI was trying to make this no functional change, but if the loop running more than once is WAI, happy to tweak this CL.",
+      "parentUuid": "2f32e9e1_622a3d19",
+      "range": {
+        "startLine": 317,
+        "startChar": 1,
+        "endLine": 317,
+        "endChar": 65
+      },
+      "revId": "5b3e1c2cb842cd5097706bead8828ae359b4fe3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb2df0c6_f1ae6aa2",
+        "filename": "msm8909/gpu_tonemapper/glengine.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2020-03-17T16:52:16Z",
+      "side": 0,
+      "message": "(same question here)",
+      "revId": "5b3e1c2cb842cd5097706bead8828ae359b4fe3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
