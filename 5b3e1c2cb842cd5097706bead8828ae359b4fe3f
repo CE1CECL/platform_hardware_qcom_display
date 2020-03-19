@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "89c4706e_6c3cc8ec",
+        "filename": "msm8909/gpu_tonemapper/glengine.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 1423402
+      },
+      "writtenOn": "2020-03-19T16:28:23Z",
+      "side": 0,
+      "message": "Oh, that is my typo.\nMy meaning is that \"Since we are not on a distributed system, we may NOT need to worry about multiple errors generated from glGetError\"\n\nThat is why I can agree to check glGetError outside of a for loop. Just a reminding that the standard usage is to make it inside a for loop and call repeatedly until no error.",
+      "parentUuid": "945729ef_285781d5",
+      "range": {
+        "startLine": 317,
+        "startChar": 1,
+        "endLine": 317,
+        "endChar": 65
+      },
+      "revId": "5b3e1c2cb842cd5097706bead8828ae359b4fe3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "eb2df0c6_f1ae6aa2",
         "filename": "msm8909/gpu_tonemapper/glengine.cpp",
         "patchSetId": 4
