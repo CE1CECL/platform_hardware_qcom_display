@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a471b34e_bf34f449",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2020-10-23T17:42:50Z",
+      "side": 1,
+      "message": "Looks like this is designed to work across multiple platform versions, but we only need it to work with main so should be fine.",
+      "revId": "4d706f69ff621bc2ea173e1cc55a44fe771d3954",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
