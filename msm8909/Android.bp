@@ -1,6 +1,15 @@
 soong_namespace {
 }
 
+package {
+    // A large-scale-change added 'default_applicable_licenses' to import
+    // the below license kinds from "//:hardware_qcom_display_license":
+    //   SPDX-license-identifier-Apache-2.0
+    //   SPDX-license-identifier-BSD
+    //   legacy_not_a_contribution
+    default_applicable_licenses: ["//:hardware_qcom_display_license"],
+}
+
 cc_defaults {
     name: "display_defaults",
     cflags: [
