@@ -296,12 +296,6 @@ void HDMIDisplay::readCEUnderscanInfo()
     return;
 }
 
-HDMIDisplay::~HDMIDisplay()
-{
-    delete [] supported_video_mode_lut;
-    closeFrameBuffer();
-}
-
 /*
  * sets the fb_var_screeninfo from the hdmi_mode_timing_info
  */
